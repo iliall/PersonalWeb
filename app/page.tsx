@@ -182,7 +182,7 @@ export default function Home() {
               </a>
             </li>
             <li className="text-sm md:text-base">
-              Researcher @ University of Waterloo - {' '}
+              Researcher @ Vector Institute - {' '}
               <a
                 href="https://aclanthology.org/2025.emnlp-demos.68/"
                 target="_blank"
@@ -208,15 +208,7 @@ export default function Home() {
           </ul>
         </div>
 
-        <div className="mb-8">
-          <h2 className="text-sm md:text-base font-semibold mb-2 opacity-70 uppercase tracking-wide">Achievements</h2>
-          <ul className="list-disc list-inside space-y-1.5 opacity-90">
-            <li className="text-sm md:text-base">National Mathematical Olympiad - Silver Medal</li>
-            <li className="text-sm md:text-base">International Combinatorics Olympiad - Silver Medal</li>
-          </ul>
-        </div>
-
-        <div className="flex gap-6 flex-wrap justify-center">
+        <div className="flex gap-6 flex-wrap justify-center mt-8">
           <a
             href="https://github.com/iliall"
             target="_blank"
